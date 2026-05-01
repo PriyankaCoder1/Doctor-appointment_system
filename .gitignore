@@ -1,0 +1,41 @@
+# --- Dependencies ---
+node_modules/
+frontend/node_modules/
+
+# --- Maven / Java (backend) ---
+backend/target/
+backend/*.log
+*.class
+
+# --- Frontend build output ---
+frontend/build/
+frontend/coverage/
+
+# --- Logs & reports ---
+*.log
+logs/
+
+# --- Environment & secrets (keep *.example tracked) ---
+.env
+.env.*
+!.env.example
+
+# --- IDE ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.vscode/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Misc ---
+*.tmp
+*.swp
+*~
